@@ -13,11 +13,12 @@ pipeline {
 }
         
 
-        stage('Test') {
-            steps {
-                echo 'Starting Test Stage'
-            }
-        }
+       stage('Test') {
+    steps {
+        echo 'Running unit tests'
+        sh 'mvn test'
+    }
+}
 
         stage('Deploy') {
             steps {
