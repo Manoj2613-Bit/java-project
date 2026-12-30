@@ -6,13 +6,9 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-              echo 'Starting Build Stage'
-              sh 'whoami'
-              sh 'hostname'
-              sh 'pwd'
-              sh 'java -version'
-              sh 'mvn -version'
-            }
+             echo 'Building Java application using Maven'
+
+             sh 'mvn clean package'
         }
 
         stage('Test') {
