@@ -11,6 +11,7 @@ pipeline {
               sh 'hostname'
               sh 'pwd'
               sh 'java -version'
+              sh 'mvn -version'
             }
         }
 
