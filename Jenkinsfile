@@ -23,6 +23,7 @@ pipeline {
         stage('Deploy') {
             steps {
                 echo 'Starting Deploy Stage'
+                sh 'sleep 60'
             }
         }
     }
