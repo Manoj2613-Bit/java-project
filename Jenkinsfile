@@ -6,7 +6,11 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Starting Build Stage'
+              echo 'Starting Build Stage'
+              sh 'whoami'
+              sh 'hostname'
+              sh 'pwd'
+              sh 'java -version'
             }
         }
 
