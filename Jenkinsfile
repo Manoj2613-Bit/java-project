@@ -1,5 +1,7 @@
 pipeline {
-    agent any
+    agent {
+        label 'fresh-agent'
+    }
 
     stages {
         stage('Hello') {
