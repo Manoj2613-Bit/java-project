@@ -4,9 +4,21 @@ pipeline {
     }
 
     stages {
-        stage('Hello') {
+        stage('Build') {
             steps {
-                echo 'Hello Manoj! This is my first Jenkinsfile.'
+                echo 'Starting Build Stage'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Starting Test Stage'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Starting Deploy Stage'
             }
         }
     }
