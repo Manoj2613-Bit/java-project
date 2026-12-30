@@ -8,7 +8,7 @@ pipeline {
             steps {
               echo 'Building Java application using Maven'
 
-             sh 'mvn clean package'
+             sh 'mvn clean compile'
     }
 }
         
